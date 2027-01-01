@@ -12,6 +12,23 @@ Fonnesy — десктопный плеер для тех, кто не прос�
 
 Установщик под Windows (NSIS). После установки приложение само проверяет обновления — вручную ничего качать повторно не нужно.
 
+## Скриншоты
+
+![Fonnesy — главный экран](docs/screenshots/hub-desktop.png)
+
+<details>
+<summary>Ещё экраны</summary>
+
+| Развёрнутый плеер | Плеер-бар |
+| --- | --- |
+| ![Fonnesy — развёрнутый плеер](docs/screenshots/expanded-player-desktop.png) | ![Fonnesy — плеер-бар](docs/screenshots/player-bar-desktop.png) |
+
+**Мобильный вид**
+
+<img src="docs/screenshots/hub-mobile.png" alt="Fonnesy — главный экран на мобильном" width="320" />
+
+</details>
+
 ## Почему Fonnesy
 
 - **Музыка — главный герой.** Плеер сделан для ежедневного прослушивания, а не для галочки в портфолио.
